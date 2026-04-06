@@ -1,0 +1,46 @@
+class String{
+ public static void main(String args[]){
+ String str="Aniket";
+ String str2="Minal";
+ System.out.println(str);
+ 
+ 
+//concat
+ String Res=str.concat(str2);
+  System.out.println(Res);
+  
+ //isEqual
+boolean isEqual=str.equals(str2);
+System.out.println("equals_Method- " +isEqual);
+
+ //Substring
+String Substr=Res.substring(3);
+System.out.println("Substring_Method- " +Substr);
+
+//replace
+String Replace=Res.replace("i","u");
+System.out.println("Replace_Method- " +Replace);
+
+//split
+
+String[] ABc= Res.split(" ,");
+System.out.println(ABc[]);
+
+//compareTo
+
+String s1 = "Apple"; 
+String s2 = "Banana"; 
+int result = s1.compareTo(s2);
+System.out.println("CompareTo_Method"+ result);
+
+int k ="ApplePie".compareTo("Apple");
+int k1 ="Apple".compareTo("ApplePie");
+System.out.println("k " +k);
+
+System.out.println("k1 " +k1);
+
+}
+
+
+ }
+}
